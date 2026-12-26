@@ -84,14 +84,14 @@
 <script>
   // Sayfanın ilk hali: güncel dosyayı indirirken kullanılır.
   const KAYNAK = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
-  const KATEGORILER = ["Çorbalar", "Ana Yemekler", "Salatalar", "Tatlı ve İçecek"];
+  const KATEGORILER = ["Çorbalar", "Ana Yemekler", "Salatalar", "Tatlı", "Soğuk İçecek", "Sıcak İçecek"];
   let urunler = [
     { ad:"Tarhana Çorbası", fiyat:25, kategori:"Çorbalar" },
     { ad:"Sulu Köfte", fiyat:75, kategori:"Ana Yemekler" },
     { ad:"Şehriyeli Pirinç Pilavı", fiyat:30, kategori:"Ana Yemekler" },
     { ad:"Mevsim Salatası", fiyat:25, kategori:"Salatalar" },
-    { ad:"Revani", fiyat:35, kategori:"Tatlı ve İçecek" },
-    { ad:"Ayran", fiyat:10, kategori:"Tatlı ve İçecek" }
+    { ad:"Revani", fiyat:35, kategori:"Tatlı" },
+    { ad:"Ayran", fiyat:10, kategori:"Soğuk İçecek" }
   ];
   const VERI = JSON.parse(document.getElementById("veri").textContent);
   if (VERI) urunler = VERI.urunler;
